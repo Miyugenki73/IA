@@ -1,6 +1,8 @@
 # IA
 ## Ludo - Travail
 
+## Julien - Travail
+
 ## Pierre - Travail
 En cours // Lecture de doc : 
 - A survey on deep learning in medical image analysis (Litjens et al.)
